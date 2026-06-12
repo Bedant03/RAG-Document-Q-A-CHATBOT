@@ -1,0 +1,17 @@
+streamlit
+langchain_core
+langchain_community
+langchain_groq
+python-dotenv
+langchain_chroma
+chromadb
+ipykernel
+langchain-text-splitters
+langchain_huggingface
+faiss-cpu
+langchain
+langchain-text-splitters
+langchain_ollama
+sentence-transformers
+pypdf
+torchvision
